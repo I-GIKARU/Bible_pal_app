@@ -181,3 +181,4 @@ Run tests with:
 6. Accessibility improvements
 7. CI/CD pipeline setup
 # Bible_pal_app
+# Bible_pal_app
